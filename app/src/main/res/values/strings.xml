@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PinArt</string>
+    <string name="app_tagline">AI-Assisted Pinterest Design Studio</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_assets">Assets</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_gallery">Gallery</string>
+    <string name="nav_settings">Settings</string>
+    <string name="pie_engine_name">PinArt Intelligence Engine</string>
+    <string name="pie_engine_short">PIE v1.0</string>
+</resources>

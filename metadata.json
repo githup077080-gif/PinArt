@@ -1,0 +1,6 @@
+{
+  "name": "PinArt",
+  "description": "Advanced AI-assisted Pinterest graphic design, image discovery, and asset studio powered by the local PinArt Intelligence Engine (PIE).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
